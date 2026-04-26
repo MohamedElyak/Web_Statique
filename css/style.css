@@ -1,0 +1,236 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  background-color: #e4e0e0;
+}
+/* Le style de header */
+header {
+  background-color: #000;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  font-size: 13px;
+  font-weight: bold;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.header-content > p {
+  font-size: 20px;
+  cursor: pointer;
+}
+.navbar {
+  display: flex;
+  gap: 20px;
+}
+.navbar > a {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+}
+.navbar > a:hover {
+  border-bottom: 2px solid #fff;
+}
+
+/* Le style de main */
+
+.title {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 30px 50px 0px 50px;
+  text-align: center;
+  padding: 60px;
+  box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.1);
+  border-radius: 15px;
+  background-color: #fff;
+}
+.title > p {
+  color: #555;
+}
+.title > h1 {
+  color: #333;
+  margin: 20px 0;
+}
+.btn {
+  display: flex;
+  justify-content: center;
+}
+
+.btn > a {
+  font-family: Arial, Helvetica, sans-serif;
+  text-decoration: none;
+  padding: 10px 20px;
+  background-color: #000;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 20px;
+}
+.title-sec2 {
+  display: flex;
+  flex-direction: row;
+  margin: 30px 50px 0px 50px;
+  padding: 20px;
+  box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.1);
+  border-radius: 15px;
+  background-color: #fff;
+  gap: 20px;
+}
+.paragraph {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 10px;
+  padding-top: 30px;
+}
+.paragraph > h2 {
+  font-size: 40px;
+  font-weight: bold;
+  padding-bottom: 20px;
+}
+
+.title-sec3 {
+  display: flex;
+  flex-direction: column;
+  margin: 30px 50px 0px 50px;
+  padding: 20px;
+  box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.1);
+  border-radius: 15px;
+  background-color: #fff;
+  gap: 20px;
+}
+
+.par {
+  display: flex;
+  flex-direction: column;
+}
+
+.card {
+  display: flex;
+
+  gap: 20px;
+
+  gap: 20px;
+  /* padding: 20px; */
+}
+
+.card-1 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  width: 200%;
+  background-color: #eae8e8;
+}
+.card-1 > h4 {
+  font-size: 20px;
+  font-weight: bold;
+}
+.card-1 > p {
+  color: #555;
+  /* margin: 0px 20px ; */
+}
+.video {
+  display: flex;
+  margin: 30px 50px 0px 50px;
+  padding: 20px;
+  box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.1);
+  border-radius: 15px;
+  background-color: #fff;
+  padding: 19px;
+}
+.video-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.video-container > h2 {
+  font-weight: bold;
+}
+iframe {
+  width: 370%;
+  height: 300px;
+  border: 3px solid #000;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.parm {
+  margin: 50px 50px 50px 50px;
+  padding: 20px;
+  box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.1);
+  border-radius: 15px;
+  background-color: #fff;
+  padding: 19px;
+  text-align: center;
+  font-style: italic;
+}
+.par-2 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* style de Footer */
+.foot {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background-color: #d0c4c4;
+  background-color: #000;
+}
+
+.first-div {
+  display: flex;
+  justify-content: space-around;
+  flex-direction: row;
+  gap: 200px;
+}
+.molen {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  color: #fff;
+}
+.pages {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  color: #fff;
+}
+.pages a {
+  text-decoration: none;
+  color: #fff;
+}
+.pages a:hover {
+  text-decoration: underline;
+}
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  color: #fff;
+}
+hr {
+  margin: 20px 0;
+  width: 100%;
+  box-shadow: 0 1px 2px rgba(255, 255, 255, 0.5);
+}
+.second-div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}

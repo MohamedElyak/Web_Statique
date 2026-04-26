@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  background-color: #e4e0e0;
+}
+/* Le style de header */
+header {
+  background-color: #000;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  font-size: 13px;
+  font-weight: bold;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.header-content > p {
+  font-size: 20px;
+  cursor: pointer;
+}
+.navbar {
+  display: flex;
+  gap: 20px;
+}
+.navbar > a {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+}
+.navbar > a:hover {
+  border-bottom: 2px solid #fff;
+}
+/* le style de Main */
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 30px 50px 0px 50px;
+  text-align: center;
+  padding: 60px;
+  border: 1px solid #ccc;
+  border-radius: 15px;
+  background-color: #fff;
+  gap: 20px;
+}
+.hero h1 {
+  font-size: 40px;
+  color: #333;
+}
+
+/* Le style des cartes */
+
+.cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin: 30px 50px 0px 50px;
+  text-align: center;
+  padding: 60px;
+  border: 1px solid #ccc;
+  border-radius: 15px;
+  background-color: #fff;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 15px;
+  background-color: #f9f9f9;
+  width: 300px;
+}
+
+/* Le style de video */
+.media {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  justify-content: center;
+  margin: 30px 50px 0px 50px;
+  text-align: center;
+  padding: 30px;
+  box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.1);
+  border-radius: 15px;
+  background-color: #fff;
+  margin-bottom: 50px;
+}
+.media h3 {
+  font-size: 40px;
+  color: #333;
+}
+.media video {
+  border: 1px solid #ccc;
+  border-radius: 15px;
+  margin: 0px 50px;
+  float: center;
+  width: 90%;
+  height: 300px;
+}
+
+/* Le style de footer */
+
+.foot {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background-color: #d0c4c4;
+  background-color: #000;
+}
+
+.first-div {
+  display: flex;
+  justify-content: space-around;
+  flex-direction: row;
+  gap: 200px;
+}
+.molen {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  color: #fff;
+}
+.pages {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  color: #fff;
+}
+.pages a {
+  text-decoration: none;
+  color: #fff;
+}
+.pages a:hover {
+  text-decoration: underline;
+}
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  color: #fff;
+}
+hr {
+  margin: 20px 0;
+  width: 100%;
+  box-shadow: 0 1px 2px rgba(255, 255, 255, 0.5);
+}
+.second-div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
